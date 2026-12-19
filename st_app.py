@@ -144,4 +144,4 @@ st.write("""
 
 # ------------------ FOOTER ------------------
 st.markdown("---")
-st.caption("Developed for Predictive Healthcare Planning | Poorvi Malvi | Data Analyst intern from unified mentors")
+st.caption("Developed for Predictive Healthcare Planning | HARSHAL MESHRAM| Data Science intern from unified mentors")
