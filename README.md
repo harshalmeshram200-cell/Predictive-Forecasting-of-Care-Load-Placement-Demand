@@ -130,6 +130,6 @@ Improve probabilistic forecasting with confidence intervals
 
 *👨‍💻 Author*
 
-Poorvi Malvi
-B.Tech CSE (Data Science & Engineering)
-Aspiring Data Analyst | ML & Analytics Enthusiast
+HARSHAL MESHRAM 
+B.Tech (AI & Data Science)
+Aspiring Data Scientist| Machine Learning & Analytics Enthusiast
